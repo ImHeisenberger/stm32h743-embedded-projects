@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "STM32H743 Embedded Systems Exercises"
+type: software
+authors:
+  - family-names: "Madankan"
+    given-names: "Zahra"
+    affiliation: "University of Tehran"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-20
+repository-code: "https://github.com/ImHeisenberger/stm32h743-embedded-projects"
+keywords:
+  - STM32H743
+  - embedded systems
+  - HAL
+  - ADC
+  - DMA
+  - data acquisition
