@@ -12,7 +12,6 @@ The exercises are building blocks for a data-acquisition system that digitizes p
 - SWD debug probe
 - STM32CubeMX and STM32CubeIDE; HAL from STM32Cube FW_H7 V1.13.0
 - A serial terminal on the PC (115200 baud, 8N1) for the UART examples
-- System clock: 64 MHz in all projects
 
 ## Repository layout
 
